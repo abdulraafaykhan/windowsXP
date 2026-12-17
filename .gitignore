@@ -1,0 +1,5 @@
+# Local test tooling (not part of the site)
+.tools/
+node_modules/
+.DS_Store
+Thumbs.db

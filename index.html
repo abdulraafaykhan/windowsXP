@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Abdul Raafay Khan · AI Developer · Raafay XP</title>
+  <meta name="description" content="Portfolio of Abdul Raafay Khan, an AI developer in Mumbai working on reliable LLM applications that are grounded, testable and safe to act on. Presented as a Windows XP style desktop in the browser.">
+  <meta name="author" content="Abdul Raafay Khan">
+  <meta name="theme-color" content="#245edb">
+  <meta property="og:title" content="Abdul Raafay Khan · Raafay XP">
+  <meta property="og:description" content="AI developer working on reliable LLM applications. Boot the desktop, log in and explore projects, experience and resume.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/xp.css">
+  <link rel="stylesheet" href="css/shell.css">
+  <link rel="stylesheet" href="css/apps.css">
+</head>
+<body>
+  <a href="#icons" class="skip-link" id="skip-desktop">Skip to the portfolio desktop</a>
+
+  <noscript>
+    <div style="position:fixed;inset:0;overflow:auto;background:#fff;color:#000;padding:24px;font:14px/1.5 Tahoma,sans-serif;user-select:text">
+      <h1>Abdul Raafay Khan</h1>
+      <p>AI developer working on reliable LLM applications that are grounded, testable and safe to act on. Mumbai, India.</p>
+      <p>This portfolio is an interactive Windows XP style desktop and needs JavaScript. Meanwhile:
+        <a href="mailto:khanraafay50@gmail.com">khanraafay50@gmail.com</a> ·
+        <a href="https://github.com/abdulraafaykhan">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/abdul-raafay-khan/">LinkedIn</a></p>
+    </div>
+  </noscript>
+
+  <!-- Boot -->
+  <div class="screen" id="boot" role="img" aria-label="Starting up. Click to skip.">
+    <div class="boot-logo">
+      <span data-brand-logo></span>
+      <div class="boot-word"><small>Abdul Raafay Khan</small><strong>Raafay<sup>xp</sup></strong><em class="boot-edition">Portfolio</em></div>
+    </div>
+    <div class="boot-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="boot-hint">For the best experience, press F11 for full screen. Click anywhere to skip.</div>
+    <div class="boot-foot"><span>A Windows XP style portfolio · not affiliated with Microsoft</span><span><b>AI Developer</b> · Mumbai, India</span></div>
+  </div>
+
+  <!-- Welcome / log on -->
+  <div class="screen" id="login">
+    <div class="login-top"></div>
+    <div class="login-mid">
+      <div class="login-left">
+        <div class="boot-logo">
+          <span data-brand-logo></span>
+          <div class="boot-word"><small>Abdul Raafay Khan</small><strong>Raafay<sup>xp</sup></strong></div>
+        </div>
+        <p>To begin, click on Raafay to log in</p>
+      </div>
+      <div class="login-divider" aria-hidden="true"></div>
+      <div class="login-right">
+        <button type="button" class="user-tile">
+          <span class="avatar" aria-hidden="true"></span>
+          <span>
+            <span class="name">Abdul Raafay Khan</span>
+            <span class="role">AI Developer</span>
+            <span class="loading">Loading your personal settings…</span>
+          </span>
+        </button>
+      </div>
+      <div class="welcome-word" aria-live="polite">welcome</div>
+    </div>
+    <div class="login-bottom">
+      <button type="button" class="power-btn" id="login-power"><svg class="xp-icon" width="28" height="28" aria-hidden="true"><use href="#i-power"/></svg><span>Turn off computer</span></button>
+      <p class="login-note">After you log on, the desktop is yours to explore: projects, experience, resume and a few classic programs.</p>
+    </div>
+    <div class="login-fs"><button type="button" id="login-fullscreen">Enter full screen</button></div>
+  </div>
+
+  <!-- Desktop -->
+  <div class="screen" id="desktop">
+    <main id="desktop-area" aria-label="Desktop">
+      <h1 class="sr-only">Abdul Raafay Khan, portfolio desktop</h1>
+      <nav id="icons" aria-label="Desktop applications" tabindex="-1"></nav>
+      <div id="selection-box"></div>
+      <div id="windows"></div>
+    </main>
+    <footer id="taskbar" aria-label="Taskbar">
+      <button type="button" id="start-btn" aria-haspopup="true" aria-expanded="false" aria-controls="start-menu">start</button>
+      <div id="tasks" aria-label="Open windows"></div>
+      <div id="tray">
+        <button type="button" id="volume"></button>
+        <span><span id="clock">12:00 PM</span></span>
+      </div>
+    </footer>
+    <div id="start-menu" aria-label="Start menu"></div>
+  </div>
+
+  <!-- Shutdown -->
+  <div class="screen" id="shutdown" aria-live="polite"></div>
+
+  <div id="overlay"></div>
+  <div id="crt" aria-hidden="true"></div>
+  <div id="print-root"></div>
+
+  <script src="js/core/data.js"></script>
+  <script src="js/core/icons.js"></script>
+  <script src="js/core/sound.js"></script>
+  <script src="js/core/wm.js"></script>
+  <script src="js/core/explorer.js"></script>
+  <script src="js/apps/about.js"></script>
+  <script src="js/apps/projects.js"></script>
+  <script src="js/apps/resume.js"></script>
+  <script src="js/apps/contact.js"></script>
+  <script src="js/apps/skills.js"></script>
+  <script src="js/apps/cmd.js"></script>
+  <script src="js/apps/minesweeper.js"></script>
+  <script src="js/apps/misc.js"></script>
+  <script src="js/core/shell.js"></script>
+  <script>XP.shell.init();</script>
+</body>
+</html>
